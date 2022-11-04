@@ -1,7 +1,6 @@
 # We ❤️ Web - Manuel Matuzovic > Web Accessibility Testing
 
-
-
+ 
 
 # We❤️ Web - Sanne 't Hooft > CSS trickery
 
